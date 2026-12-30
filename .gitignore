@@ -1,0 +1,22 @@
+# Data, results and guideline files are never committed
+*.csv
+!input_template.csv
+*.json
+!guideline_template.json
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.zip
+results/
+chroma_db_store/
+
+# Settings and system files
+.env
+.streamlit/
+venv/
+.venv/
+__pycache__/
+.Rhistory
+.RData
+.DS_Store

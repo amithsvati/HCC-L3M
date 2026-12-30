@@ -1,0 +1,8 @@
+streamlit>=1.32
+pandas>=2.2
+requests>=2.31
+json5>=0.9.22
+tenacity>=8.2.3
+langgraph>=0.0.37
+chromadb>=0.5.3
+sentence-transformers>=3.0.0

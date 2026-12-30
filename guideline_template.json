@@ -1,0 +1,51 @@
+{
+  "guideline_source": {
+    "organization": "<GUIDELINE_BODY>",
+    "full_title": "<GUIDELINE_TITLE>",
+    "publication_date": "<YYYY-MM>",
+    "structure_version": "<VERSION>",
+    "total_scenarios": 0
+  },
+  "treatment_modalities": {
+    "surgical_resection": {
+      "metadata": {
+        "display_name": "<Surgical resection>",
+        "treatment_intent": "<curative/palliative>",
+        "typical_bclc_stages": ["<0>", "<A>"]
+      },
+      "clinical_scenarios": [
+        {
+          "recommendation_id": "<RES-01>",
+          "page_number": "<page>",
+          "clinical_scenario": "<one clinical situation>",
+          "tumor_eligibility": {
+            "number_of_lesions": "<criterion>",
+            "largest_size": "<criterion>",
+            "macrovascular_invasion": "<criterion>",
+            "extrahepatic_spread": "<criterion>"
+          },
+          "patient_eligibility": {
+            "cirrhosis_status": "<criterion>",
+            "child_pugh_class": "<criterion>",
+            "ecog_ps": "<criterion>",
+            "portal_hypertension_markers": "<criterion>"
+          },
+          "when_to_use_resection": "<short recommendation statement>",
+          "absolute_contraindications": [
+            { "criterion": "<contraindication>" }
+          ],
+          "relative_contraindications": [
+            { "criterion": "<contraindication>" }
+          ],
+          "evidence_grade": "<grade>",
+          "recommendation_strength": "<strength>",
+          "primary_citation": {
+            "page": "<page>",
+            "section": "<section>",
+            "full_quote": "<guideline text for this recommendation>"
+          }
+        }
+      ]
+    }
+  }
+}
